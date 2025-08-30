@@ -1,0 +1,15 @@
+[submodule "langchain-rust"]
+	path = langchain-rust
+	url = https://github.com/ple1n/langchain-rust
+[submodule "async-openai"]
+	path = async-openai
+	url = https://github.com/ple1n/async-openai
+[submodule "icebreaker"]
+	path = icebreaker
+	url = https://github.com/ple1n/icebreaker
+[submodule "thiserror"]
+	path = thiserror
+	url = https://github.com/ple1n/thiserror
+[submodule "rcu_cell"]
+	path = rcu_cell
+	url = https://github.com/ple1n/rcu_cell
